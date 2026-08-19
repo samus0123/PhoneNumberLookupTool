@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phonelookup"
+version = "1.0.0"
+description = "Look up the registered owner of a phone number."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["phonenumbers>=8.13"]
+
+[project.scripts]
+phonelookup = "phonelookup.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["phonelookup*"]

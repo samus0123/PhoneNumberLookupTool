@@ -1,0 +1,4 @@
+# Optional but strongly recommended: high-quality offline parsing,
+# validation, region and carrier metadata. The tool degrades to a
+# built-in fallback parser when this is not installed.
+phonenumbers>=8.13
